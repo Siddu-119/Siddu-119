@@ -1,36 +1,36 @@
-# Hi there, I'm Siddu B R 👋
+Siddu B R
 
-### 💻 BE Student | Aspiring Software Developer | Building Ideas Into Reality 🚀
+BE Student | Aspiring Software Developer
 
-I'm passionate about software development and enjoy turning ideas into practical applications.
+I am an aspiring Software Developer interested in building practical applications and developing reliable software solutions. I enjoy working across frontend and backend technologies, exploring new tools, and improving my technical skills through hands-on projects.
 
-- 🔭 Building full-stack web applications
-- 🌱 Improving my skills in React.js, Java, Spring Boot, Python and MySQL
-- 🚀 Learning through hands-on projects
-- 💡 Interested in problem-solving and building useful software
+Technical Skills
 
-### 🛠️ Tech Stack
+- Frontend: HTML, CSS, JavaScript, React.js
+- Backend: Java, Spring Boot, Python
+- Databases: MySQL, MongoDB
+- Tools: Git, GitHub, Visual Studio Code
 
-- **Frontend:** HTML, CSS, JavaScript, React.js
-- **Backend:** Java, Spring Boot, Python
-- **Database:** MySQL, MongoDB
-- **Tools:** Git, GitHub, VS Code
+Featured Projects
 
-### 🚀 Featured Projects
+- Project Management System (PTMS) – A full-stack application for project tracking, task management, and team collaboration.
+- Galaxy Strike – A 2D space shooter game developed using Python and Pygame.
+- Homestay Booking – A collaborative full-stack accommodation booking application.
+- College Website Clone – A frontend web development project.
 
-- **Project Management System (PTMS)** – Full-stack project and task management application.
-- **Galaxy Strike** – 2D space shooter game built using Python and Pygame.
-- **Homestay Booking** – Collaborative full-stack booking application.
-- **College Website Clone** – Frontend website project.
+Current Focus
 
-### 🌐 Connect With Me
+- Building full-stack web applications.
+- Strengthening Java and Spring Boot development.
+- Improving problem-solving and programming skills.
+- Exploring modern software development technologies.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/siddubr/)
-- 🌍 [Portfolio](https://my-portfoliosiddubr119.vercel.app/)
-- 💻 [GitHub](https://github.com/Siddu-119)
+Connect With Me
+
+- LinkedIn: "Siddu B R" (https://www.linkedin.com/in/siddubr/)
+- Portfolio: "Personal Portfolio" (https://my-portfoliosiddubr119.vercel.app/)
+- GitHub: "Siddu-119" (https://github.com/Siddu-119)
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-**Build. Code. Innovate.**
+Build. Code. Innovate.
