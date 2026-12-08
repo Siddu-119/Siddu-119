@@ -6,7 +6,7 @@ I am an aspiring Software Developer interested in building practical application
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -47,27 +47,63 @@ I am an aspiring Software Developer interested in building practical application
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-- **[EcoSort AI](https://github.com/Siddu-119/EcoSort-AI)** – AI-powered smart waste classification platform (9 categories) with BBMP segregation guidance in English & Kannada and EcoPoints rewards (`React`, `FastAPI`, `PostgreSQL`, `PyTorch / MobileNetV3`).  
-  🔗 [Live App](https://ecosort-smart.vercel.app/) · [Demo Video](https://youtu.be/EKAgyBHhmzk)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>♻️ EcoSort AI</h3>
+      <p>AI-powered smart waste classification across <strong>9 categories</strong> with BBMP segregation guidance in English & Kannada and EcoPoints rewards.</p>
+      <p><strong>Stack:</strong> <code>React</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>PyTorch</code> · <code>MobileNetV3</code></p>
+      <p>
+        <a href="https://ecosort-smart.vercel.app/"><img src="https://img.shields.io/badge/Live_App-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" /></a>
+        <a href="https://github.com/Siddu-119/EcoSort-AI"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="https://youtu.be/EKAgyBHhmzk"><img src="https://img.shields.io/badge/Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Video" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏙️ CivicPulse</h3>
+      <p>Smart city governance platform for citizen complaint tracking, geospatial mapping, and automated administrative triage.</p>
+      <p><strong>Stack:</strong> <code>React 19</code> · <code>TypeScript</code> · <code>Java 25</code> · <code>Spring Boot 4</code> · <code>JWT</code> · <code>TiDB Cloud</code></p>
+      <p>
+        <a href="https://civicpulse-governance.vercel.app/"><img src="https://img.shields.io/badge/Live_App-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" /></a>
+        <a href="https://github.com/Siddu-119/CivicPulse"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="https://youtu.be/9t5dMU2NxFs"><img src="https://img.shields.io/badge/Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Video" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Autonomous Market Governance (AMG)</h3>
+      <p>Academic multi-agent market simulation framework (<strong>200 agents</strong>, <strong>120 experiment runs</strong>) studying explainability and regulatory compliance.</p>
+      <p><strong>Stack:</strong> <code>Python</code> · <code>FastAPI</code> · <code>React.js</code> · <code>Multi-Agent Simulation</code></p>
+      <p>
+        <a href="https://frontend-nycz.vercel.app/"><img src="https://img.shields.io/badge/Dashboard-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Research Dashboard" /></a>
+        <a href="https://github.com/Siddu-119/Autonomous-Market-Governance"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ KavachLive</h3>
+      <p>AI-powered digital arrest and impersonation shield featuring <strong>Guardian Mode</strong>, audio/screenshot analysis, and Family SOS alerts.</p>
+      <p><strong>Stack:</strong> <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express</code> · <code>Gemini API</code></p>
+      <p>
+        <a href="https://kavach-live-31c2.onrender.com/"><img src="https://img.shields.io/badge/Live_App-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="Live App" /></a>
+        <a href="https://github.com/Siddu-119/kavach-live"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- **[CivicPulse](https://github.com/Siddu-119/CivicPulse)** – Smart city complaint submission, location mapping, and administrative triage platform (`React 19`, `TypeScript`, `Java 25`, `Spring Boot 4`, `Spring Security`, `JWT`, `TiDB Cloud`).  
-  🔗 [Live App](https://civicpulse-governance.vercel.app/) · [Demo Video](https://youtu.be/9t5dMU2NxFs)
+### 📂 Additional Projects
 
-- **[Autonomous Market Governance (AMG)](https://github.com/Siddu-119/Autonomous-Market-Governance)** – Academic multi-agent market simulation framework (200 agents, 120 experiment runs) investigating explainability and regulatory compliance (`Python`, `FastAPI`, `React.js`).  
-  🔗 [Research Dashboard](https://frontend-nycz.vercel.app/)
-
-- **[KavachLive](https://github.com/Siddu-119/kavach-live)** – AI-powered digital arrest and impersonation shield featuring Guardian Mode, audio/screenshot analysis, and Family SOS alerts (`React`, `Vite`, `Tailwind CSS`, `Node.js`, `Express`, `Google Gemini API`).  
-  🔗 [Live App](https://kavach-live-31c2.onrender.com/)
-
-### Additional Projects
-- **[Project & Task Management System (PTMS)](https://github.com/Siddu-119/Project-and-Task-Management-System)** – Full-stack project tracking and team collaboration platform (`React`, `Spring Boot`, `MySQL`, `JWT`).
-- **[Galaxy Strike](https://github.com/Siddu-119/Galaxy-Strike)** – 2D space shooter game built with `Python` and `Pygame` ([Showcase Site](https://galaxy-strike-website.vercel.app/)).
+| Project | Overview | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Project & Task Management System (PTMS)** | Full-stack project tracking, role-based access, and team collaboration platform. | `React` `Spring Boot` `MySQL` `JWT` | [Code](https://github.com/Siddu-119/Project-and-Task-Management-System) |
+| **Galaxy Strike** | 2D arcade space shooter game with custom sprites, collision physics, and score tracking. | `Python` `Pygame` `React` | [Showcase](https://galaxy-strike-website.vercel.app/) · [Code](https://github.com/Siddu-119/Galaxy-Strike) |
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
 - Building scalable full-stack web applications with React, TypeScript, Spring Boot, and FastAPI.
 - Developing practical AI/ML and cybersecurity solutions.
@@ -76,10 +112,10 @@ I am an aspiring Software Developer interested in building practical application
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddubr/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfoliosiddubr119.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfoliosiddubr119.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Siddu-119)
 
 ---
