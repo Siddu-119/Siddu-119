@@ -98,7 +98,7 @@ I am an aspiring Software Developer interested in building practical application
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Project & Task Management System (PTMS)** | Full-stack project tracking, role-based access, and team collaboration platform. | `React` `Spring Boot` `MySQL` `JWT` | [Code](https://github.com/Siddu-119/Project-and-Task-Management-System) |
+| **Project & Task Management System (PTMS)** | Full-stack project tracking, role-based access, and team collaboration platform. | `React` `Spring Boot` `MySQL` `JWT` | [Code](https://github.com/Siddu-119/Project-Task-Management-System) |
 | **Galaxy Strike** | 2D arcade space shooter game with custom sprites, collision physics, and score tracking. | `Python` `Pygame` `React` | [Showcase](https://galaxy-strike-website.vercel.app/) · [Code](https://github.com/Siddu-119/Galaxy-Strike) |
 
 ---
